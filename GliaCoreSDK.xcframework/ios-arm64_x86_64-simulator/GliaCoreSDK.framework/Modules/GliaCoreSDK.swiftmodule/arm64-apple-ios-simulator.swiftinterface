@@ -614,6 +614,7 @@ public struct SendMessagePayload : Swift.Equatable {
 }
 extension GliaCoreSDK.SendMessagePayload {
   public init(content: Swift.String, attachment: GliaCoreSDK.Attachment?)
+  public init(fileId: Swift.String)
 }
 extension GliaCoreSDK.SendMessagePayload : Swift.ExpressibleByStringLiteral {
   public init(stringLiteral value: Swift.String)
@@ -976,18 +977,21 @@ extension GliaCoreSDK.GliaCore {
   }
 }
 extension GliaCoreSDK.GliaCore.Authentication {
+  public typealias TokenExpiredHandler = () -> Swift.Void
+  public func setTokenExpiredHandler(_ handler: GliaCoreSDK.GliaCore.Authentication.TokenExpiredHandler?)
   public func refresh(with idToken: GliaCoreSDK.GliaCore.IdToken, externalAccessToken: GliaCoreSDK.GliaCore.ExternalAccessToken?, _ completion: @escaping (Swift.Result<Swift.Void, GliaCoreSDK.GliaCoreError>) -> Swift.Void)
   public func authenticate(with idToken: GliaCoreSDK.GliaCore.IdToken, externalAccessToken: GliaCoreSDK.GliaCore.ExternalAccessToken?, shouldRequestPushNotificationSystemPermission: @escaping (@escaping (Swift.Bool) -> Swift.Void) -> Swift.Void, completion: @escaping (Swift.Result<Swift.Void, GliaCoreSDK.GliaCoreError>) -> Swift.Void)
   public func deauthenticate(shouldStopPushNotifications: Swift.Bool = false, _ completion: @escaping (Swift.Result<Swift.Void, GliaCoreSDK.GliaCoreError>) -> Swift.Void)
   public var isAuthenticated: Swift.Bool {
     get
   }
-  public init(authenticateWithIdToken: @escaping (Swift.String, Swift.String?, @escaping (@escaping (Swift.Bool) -> Swift.Void) -> Swift.Void, @escaping (Swift.Result<Swift.Void, any Swift.Error>) -> Swift.Void) -> Swift.Void = { _, _, _, _ in }, deauthenticateWithCallback: @escaping (Swift.Bool, @escaping (Swift.Result<Swift.Void, any Swift.Error>) -> Swift.Void) -> Swift.Void = { _, _ in }, isAuthenticatedClosure: @escaping () -> Swift.Bool = { false }, refresh: @escaping (Swift.String, Swift.String?, @escaping (Swift.Result<Swift.Void, GliaCoreSDK.GliaCoreError>) -> Swift.Void) -> Swift.Void = { _, _, _ in })
+  public init(authenticateWithIdToken: @escaping (Swift.String, Swift.String?, @escaping (@escaping (Swift.Bool) -> Swift.Void) -> Swift.Void, @escaping (Swift.Result<Swift.Void, any Swift.Error>) -> Swift.Void) -> Swift.Void = { _, _, _, _ in }, deauthenticateWithCallback: @escaping (Swift.Bool, @escaping (Swift.Result<Swift.Void, any Swift.Error>) -> Swift.Void) -> Swift.Void = { _, _ in }, isAuthenticatedClosure: @escaping () -> Swift.Bool = { false }, refresh: @escaping (Swift.String, Swift.String?, @escaping (Swift.Result<Swift.Void, GliaCoreSDK.GliaCoreError>) -> Swift.Void) -> Swift.Void = { _, _, _ in }, storeTokenExpiredHandler: @escaping (GliaCoreSDK.GliaCore.Authentication.TokenExpiredHandler?) -> Swift.Void = { _ in })
 }
 extension GliaCoreSDK.GliaCore.Authentication {
   public enum Error : Swift.Error {
     case failedToAuthenticateWithIdToken
     case notAuthenticated
+    case alreadyAuthenticated
     case visitorMissing
     case expiredAccessToken
     public static func == (a: GliaCoreSDK.GliaCore.Authentication.Error, b: GliaCoreSDK.GliaCore.Authentication.Error) -> Swift.Bool
