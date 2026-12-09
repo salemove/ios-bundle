@@ -31,8 +31,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "GliaCoreSDK",
-            url: "https://github.com/salemove/ios-bundle/releases/download/4.0.1/GliaCoreSDK.xcframework.zip",
-            checksum: "970110dbe7674dee5e3e1e60ebd0ca3ba7aaeef19ce76af0e02ef4804872d7c8"
+            url: "https://github.com/salemove/ios-bundle/releases/download/4.1.0/GliaCoreSDK.xcframework.zip",
+            checksum: "aeb9cd6a7b87017a23c09d7cbcc69ad5061665f0623f7c0debbdae727f75b715"
         ),
         .binaryTarget(
             name: "GliaOpenTelemetry",
@@ -41,8 +41,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "PhoenixChannelsClient",
-            url: "https://github.com/salemove/phoenix-channels-kmm-bundle/releases/download/1.3.2/PhoenixChannelsClient.xcframework.zip",
-            checksum: "efe66666503af08fbcbd6020fe0c4c79fcb30bfac8f9fef0e03fa1b8a86e3f2d"
+            url: "https://github.com/salemove/phoenix-channels-kmm-bundle/releases/download/2.0.0/PhoenixChannelsClient.xcframework.zip",
+            checksum: "2a04b76aeb443f4bdf39129ad8dd5af02bf5206e0bb7f82da4230e54a4f058b1"
         ),
         .target(
             name: "GliaSDK",
