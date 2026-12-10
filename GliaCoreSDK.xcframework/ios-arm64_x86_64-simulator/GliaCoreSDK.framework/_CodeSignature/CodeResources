@@ -26,43 +26,43 @@
 		</data>
 		<key>Modules/GliaCoreSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		MaXC7b+e7NiPPsQD1agHZs+JOiY=
+		IkJoJ+DEl+/0VGEFwE0ApT0+f4U=
 		</data>
 		<key>Modules/GliaCoreSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ssnWSUcREbCU9nAKPsgDyr/EXu8=
+		Ny0bzBeB+lI7mcZrcfBTvm8/loc=
 		</data>
 		<key>Modules/GliaCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		9GMNt1IUH10FGDYAhICWGJOv1dA=
+		7uJfyn4SSv8fLOrqedeM8ZC24YE=
 		</data>
 		<key>Modules/GliaCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ftBxxqrOs1pXiX8KRjDjYFxdHo8=
+		IsZAfsCEEKP6OqNKUPg5YBqrB8w=
 		</data>
 		<key>Modules/GliaCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		pyY8P1A7HYVLqkNFvy8ISOe96pc=
+		M/BDfwZKxd4UeTJG5ezYO+l0LnY=
 		</data>
 		<key>Modules/GliaCoreSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		MaXC7b+e7NiPPsQD1agHZs+JOiY=
+		IkJoJ+DEl+/0VGEFwE0ApT0+f4U=
 		</data>
 		<key>Modules/GliaCoreSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		6AfVEKcqDY0ctihtIGhOa8Jup84=
+		nZw/T+ULOH9DNYkFF982ffpgzIU=
 		</data>
 		<key>Modules/GliaCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		46hX1lWyVcvfjdARe5hcSY3cXmI=
+		Y+EOUJIi9YDI0GhlWFBBeDz2+5U=
 		</data>
 		<key>Modules/GliaCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		SHUq2BSJHF76Yx9XgmIw77eUzDg=
+		+w07wK69HuUqN6LvYHBT6PCsdvw=
 		</data>
 		<key>Modules/GliaCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		6FOn5hi5UgfgVHHCvYfSURZaX+I=
+		/vO9zywKvwe6zJmQISwgMlvWFe8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -107,70 +107,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EiA/vfX2XwJ3NZZpU4AK7vi524K2oYZiaO+UwfkQsmA=
+			gKa0n485QGHtEqulc26y0GdWUDWqWkd48dE9k1YF8E8=
 			</data>
 		</dict>
 		<key>Modules/GliaCoreSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5ZDybLSelh9vcwabArQ1aR5JemisrmtjvR5D8gBTJ9E=
+			RjN6FqCve+AieRBM/BZgZ4JO26r1T1FzR2B/AE9xk60=
 			</data>
 		</dict>
 		<key>Modules/GliaCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vZGmjJg6lbaStt1lAcmaKgCJ3D94qUV5z/vhn7a00NQ=
+			23IISav9s3EtPA6ULdY0z2cL197bMN/cgQuSFyBn0Dk=
 			</data>
 		</dict>
 		<key>Modules/GliaCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fdVx+k1N59S6UbX4fP3HLd5KoGdSAB721SQjEgUn+78=
+			6HVj8V/dgOTYw9CUCHDnqLcLbxyKpkn1tt9WhWeT2HM=
 			</data>
 		</dict>
 		<key>Modules/GliaCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/n8McMlyk4mzQNfl6n1orvaX2yy8hMVWvkrphIM0+qQ=
+			NZp56weq3udJekM9cm+8FTNJVEkJ7a7ghGQjLqC48ek=
 			</data>
 		</dict>
 		<key>Modules/GliaCoreSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EiA/vfX2XwJ3NZZpU4AK7vi524K2oYZiaO+UwfkQsmA=
+			gKa0n485QGHtEqulc26y0GdWUDWqWkd48dE9k1YF8E8=
 			</data>
 		</dict>
 		<key>Modules/GliaCoreSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EOhX/J3gORX6/DCGDBvTFXutLDfheRDbKIKk4tfIzpk=
+			3Mn+CnOXiwFbF42iMJO1X6yOzbSCGbAfJKskbU/ST54=
 			</data>
 		</dict>
 		<key>Modules/GliaCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			L474EEJwLbfJNLqzlNxRwtuJxDSlEbTp23/Ga9fhhGU=
+			Cs0eTEHmBiScwSidCu/5JAS07V6CuMVVAj8RpspJtWQ=
 			</data>
 		</dict>
 		<key>Modules/GliaCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/dGdX+lv6fhKXv6cGUYNhWD8Q0eMG3wbnWTP7UlbSHA=
+			DVLclr7FPZ4OIy8Bw2ipsfJYh5yB2B0V4VJeDdF7qiQ=
 			</data>
 		</dict>
 		<key>Modules/GliaCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ln7gYunS2NQye2h2ESeqSzGDnk9GqA0V5OU3DY94zpY=
+			G96pE6HjidTVcHqk8vtJxXAIr06qtU496Vk4i1O5CvA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

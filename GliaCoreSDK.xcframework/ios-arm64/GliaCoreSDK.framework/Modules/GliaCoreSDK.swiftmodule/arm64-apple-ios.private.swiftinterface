@@ -9,8 +9,6 @@ import CoreServices
 import CryptoKit
 import Dispatch
 import Foundation
-import GliaCoreDependency
-import GliaCoreDependency/*.SwiftPhoenixClient*/
 @_exported import GliaCoreSDK
 import GliaOpenTelemetry
 import Network
@@ -19,7 +17,6 @@ import ReplayKit
 import ReplayKit/*.RPSampleBufferType*/
 import Security
 import Swift
-import TwilioVoice
 import UIKit
 import UniformTypeIdentifiers
 import UserNotifications
@@ -1475,6 +1472,23 @@ extension GliaCoreSDK.GliaCore {
 extension GliaCoreSDK.GliaCore.LocaleProvider {
   @_spi(GliaWidgets) final public func getRemoteStringForWidgets(_ key: Swift.String) -> Swift.String?
 }
+@_spi(GliaWidgets) public enum AudioOutputRoute : Swift.Equatable, Swift.Sendable {
+  @_spi(GliaWidgets) case speaker
+  @_spi(GliaWidgets) case receiver
+  @_spi(GliaWidgets) case headphones
+  @_spi(GliaWidgets) case bluetooth
+  @_spi(GliaWidgets) case other
+  @_spi(GliaWidgets) public static func == (a: GliaCoreSDK.AudioOutputRoute, b: GliaCoreSDK.AudioOutputRoute) -> Swift.Bool
+  @_spi(GliaWidgets) public func hash(into hasher: inout Swift.Hasher)
+  @_spi(GliaWidgets) public var hashValue: Swift.Int {
+    @_spi(GliaWidgets) get
+  }
+}
+extension GliaCoreSDK.GliaCore {
+  @_spi(GliaWidgets) @discardableResult
+  final public func setSpeakerEnabledForWidgets(_ isEnabled: Swift.Bool) async -> GliaCoreSDK.AudioOutputRoute
+  @_spi(GliaWidgets) final public func currentAudioOutputRouteForWidgets() async -> GliaCoreSDK.AudioOutputRoute
+}
 public struct QueueForEngagementOptions {
   public let queueIds: [Swift.String]
   public let visitorContext: GliaCoreSDK.VisitorContext?
@@ -1657,6 +1671,7 @@ extension GliaCoreSDK.CameraDevice.Facing : Swift.Equatable {}
 extension GliaCoreSDK.CameraDevice.Facing : Swift.Hashable {}
 @_spi(GliaWidgets) extension GliaCoreSDK.NetworkConnectionMonitor.NetworkStatus : Swift.Equatable {}
 @_spi(GliaWidgets) extension GliaCoreSDK.NetworkConnectionMonitor.NetworkStatus : Swift.Hashable {}
+@_spi(GliaWidgets) extension GliaCoreSDK.AudioOutputRoute : Swift.Hashable {}
 extension GliaCoreSDK.Engagement.ActionOnEnd : Swift.Decodable {}
 extension GliaCoreSDK.PushTiming : Swift.Equatable {}
 extension GliaCoreSDK.PushTiming : Swift.Hashable {}
