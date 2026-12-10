@@ -14,11 +14,8 @@ let package = Package(
         )
     ],
     targets: [
-        .binaryTarget(
-            name: "GliaCoreDependency",
-            url: "https://github.com/salemove/ios-bundle/releases/download/2.1.5/GliaCoreDependency.xcframework.zip",
-            checksum: "e1167125f79667a360aa61dffefcb2cbfae56a85cc7ef0571bb033129186d1ce"
-        ),
+        // GliaCoreSDK has MediaKit compiled in, and MediaKit's Twilio engine
+        // links TwilioVoice dynamically, so consumers still need this binary.
         .binaryTarget(
             name: "TwilioVoice",
             url: "https://github.com/twilio/twilio-voice-ios/releases/download/6.8.0/TwilioVoice.xcframework.zip",
@@ -31,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "GliaCoreSDK",
-            url: "https://github.com/salemove/ios-bundle/releases/download/4.1.0/GliaCoreSDK.xcframework.zip",
-            checksum: "aeb9cd6a7b87017a23c09d7cbcc69ad5061665f0623f7c0debbdae727f75b715"
+            url: "https://github.com/salemove/ios-bundle/releases/download/4.1.1/GliaCoreSDK.xcframework.zip",
+            checksum: "d257e3a2a3c7e24cb0a29305eff6ab27a7209ab854b2d8cb980cb62371d9c205"
         ),
         .binaryTarget(
             name: "GliaOpenTelemetry",
@@ -48,7 +45,6 @@ let package = Package(
             name: "GliaSDK",
             dependencies: [
                 "GliaCoreSDK",
-                "GliaCoreDependency",
                 "TwilioVoice",
                 "WebRTC",
                 "PhoenixChannelsClient",

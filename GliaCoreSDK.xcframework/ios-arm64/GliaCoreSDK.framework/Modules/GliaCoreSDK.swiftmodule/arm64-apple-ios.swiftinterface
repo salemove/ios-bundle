@@ -9,8 +9,6 @@ import CoreServices
 import CryptoKit
 import Dispatch
 import Foundation
-import GliaCoreDependency
-import GliaCoreDependency/*.SwiftPhoenixClient*/
 @_exported import GliaCoreSDK
 import GliaOpenTelemetry
 import Network
@@ -19,7 +17,6 @@ import ReplayKit
 import ReplayKit/*.RPSampleBufferType*/
 import Security
 import Swift
-import TwilioVoice
 import UIKit
 import UniformTypeIdentifiers
 import UserNotifications

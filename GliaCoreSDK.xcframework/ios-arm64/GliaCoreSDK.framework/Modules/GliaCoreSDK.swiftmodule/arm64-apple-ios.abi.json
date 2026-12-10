@@ -34,13 +34,6 @@
       },
       {
         "kind": "Import",
-        "name": "GliaCoreDependency",
-        "printedName": "GliaCoreDependency",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
         "name": "PhoenixChannelsClient",
         "printedName": "PhoenixChannelsClient",
         "declKind": "Import",
@@ -3070,6 +3063,81 @@
       },
       {
         "kind": "Import",
+        "name": "MediaKit",
+        "printedName": "MediaKit",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "MediaKit",
+        "printedName": "MediaKit",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "MediaKit",
+        "printedName": "MediaKit",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "MediaKit",
+        "printedName": "MediaKit",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -3111,15 +3179,25 @@
       },
       {
         "kind": "Import",
-        "name": "WebRTC",
-        "printedName": "WebRTC",
+        "name": "Foundation",
+        "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
+        "name": "MediaKit",
+        "printedName": "MediaKit",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebRTC",
+        "printedName": "WebRTC",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
       },
@@ -3139,6 +3217,44 @@
         "declAttributes": [
           "AccessControl"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "MediaKit",
+        "printedName": "MediaKit",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "WebRTC",
+        "printedName": "WebRTC",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
       },
       {
         "kind": "Import",
@@ -14017,13 +14133,6 @@
       },
       {
         "kind": "Import",
-        "name": "GliaCoreDependency",
-        "printedName": "GliaCoreDependency",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -14657,13 +14766,6 @@
       },
       {
         "kind": "Import",
-        "name": "GliaCoreDependency",
-        "printedName": "GliaCoreDependency",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
         "name": "PhoenixChannelsClient",
         "printedName": "PhoenixChannelsClient",
         "declKind": "Import",
@@ -14701,13 +14803,6 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "TwilioVoice",
-        "printedName": "TwilioVoice",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
       },
@@ -14801,6 +14896,30 @@
         "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "MediaKit",
+        "printedName": "MediaKit",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
       },
       {
         "kind": "Import",
@@ -16909,13 +17028,6 @@
       },
       {
         "kind": "Import",
-        "name": "AVFoundation",
-        "printedName": "AVFoundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -16925,20 +17037,6 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "GliaCoreDependency",
-        "printedName": "GliaCoreDependency",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
       },
@@ -16974,27 +17072,6 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "TwilioVoice",
-        "printedName": "TwilioVoice",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Combine",
-        "printedName": "Combine",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
       },
@@ -18097,23 +18174,6 @@
         "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "MediaKit",
-        "printedName": "MediaKit",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK",
-        "declAttributes": [
-          "AccessControl"
-        ]
       },
       {
         "kind": "Import",
@@ -22633,6 +22693,13 @@
         "kind": "Import",
         "name": "UserNotifications",
         "printedName": "UserNotifications",
+        "declKind": "Import",
+        "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
       },
@@ -27662,13 +27729,6 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "GliaCoreDependency",
-        "printedName": "GliaCoreDependency",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
       },
@@ -40182,6 +40242,69 @@
                 "mangledName": "$ss9EscapableP"
               }
             ]
+          },
+          {
+            "kind": "Function",
+            "name": "setSpeakerEnabledForWidgets",
+            "printedName": "setSpeakerEnabledForWidgets(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AudioOutputRoute",
+                "printedName": "GliaCoreSDK.AudioOutputRoute",
+                "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11GliaCoreSDK0aB0C27setSpeakerEnabledForWidgetsyAA16AudioOutputRouteOSbYaF",
+            "mangledName": "$s11GliaCoreSDK0aB0C27setSpeakerEnabledForWidgetsyAA16AudioOutputRouteOSbYaF",
+            "moduleName": "GliaCoreSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "spi_group_names": [
+              "GliaWidgets"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "currentAudioOutputRouteForWidgets",
+            "printedName": "currentAudioOutputRouteForWidgets()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AudioOutputRoute",
+                "printedName": "GliaCoreSDK.AudioOutputRoute",
+                "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11GliaCoreSDK0aB0C33currentAudioOutputRouteForWidgetsAA0efG0OyYaF",
+            "mangledName": "$s11GliaCoreSDK0aB0C33currentAudioOutputRouteForWidgetsAA0efG0OyYaF",
+            "moduleName": "GliaCoreSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "spi_group_names": [
+              "GliaWidgets"
+            ],
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
@@ -40749,27 +40872,6 @@
       },
       {
         "kind": "Import",
-        "name": "TwilioVoice",
-        "printedName": "TwilioVoice",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Combine",
-        "printedName": "Combine",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
         "name": "UserNotifications",
         "printedName": "UserNotifications",
         "declKind": "Import",
@@ -41021,43 +41123,8 @@
       },
       {
         "kind": "Import",
-        "name": "Combine",
-        "printedName": "Combine",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
         "name": "WebRTC",
         "printedName": "WebRTC",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Combine",
-        "printedName": "Combine",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
       },
@@ -41121,13 +41188,6 @@
         "kind": "Import",
         "name": "PhoenixChannelsClient",
         "printedName": "PhoenixChannelsClient",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "GliaCoreDependency",
-        "printedName": "GliaCoreDependency",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
       },
@@ -42654,20 +42714,6 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Combine",
-        "printedName": "Combine",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
         "name": "Combine",
         "printedName": "Combine",
         "declKind": "Import",
@@ -43139,22 +43185,401 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AudioOutputRoute",
+        "printedName": "AudioOutputRoute",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "speaker",
+            "printedName": "speaker",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(GliaCoreSDK.AudioOutputRoute.Type) -> GliaCoreSDK.AudioOutputRoute",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioOutputRoute",
+                    "printedName": "GliaCoreSDK.AudioOutputRoute",
+                    "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "GliaCoreSDK.AudioOutputRoute.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioOutputRoute",
+                        "printedName": "GliaCoreSDK.AudioOutputRoute",
+                        "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11GliaCoreSDK16AudioOutputRouteO7speakeryA2CmF",
+            "mangledName": "$s11GliaCoreSDK16AudioOutputRouteO7speakeryA2CmF",
+            "moduleName": "GliaCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GliaWidgets"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "receiver",
+            "printedName": "receiver",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(GliaCoreSDK.AudioOutputRoute.Type) -> GliaCoreSDK.AudioOutputRoute",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioOutputRoute",
+                    "printedName": "GliaCoreSDK.AudioOutputRoute",
+                    "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "GliaCoreSDK.AudioOutputRoute.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioOutputRoute",
+                        "printedName": "GliaCoreSDK.AudioOutputRoute",
+                        "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11GliaCoreSDK16AudioOutputRouteO8receiveryA2CmF",
+            "mangledName": "$s11GliaCoreSDK16AudioOutputRouteO8receiveryA2CmF",
+            "moduleName": "GliaCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GliaWidgets"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "headphones",
+            "printedName": "headphones",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(GliaCoreSDK.AudioOutputRoute.Type) -> GliaCoreSDK.AudioOutputRoute",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioOutputRoute",
+                    "printedName": "GliaCoreSDK.AudioOutputRoute",
+                    "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "GliaCoreSDK.AudioOutputRoute.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioOutputRoute",
+                        "printedName": "GliaCoreSDK.AudioOutputRoute",
+                        "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11GliaCoreSDK16AudioOutputRouteO10headphonesyA2CmF",
+            "mangledName": "$s11GliaCoreSDK16AudioOutputRouteO10headphonesyA2CmF",
+            "moduleName": "GliaCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GliaWidgets"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "bluetooth",
+            "printedName": "bluetooth",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(GliaCoreSDK.AudioOutputRoute.Type) -> GliaCoreSDK.AudioOutputRoute",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioOutputRoute",
+                    "printedName": "GliaCoreSDK.AudioOutputRoute",
+                    "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "GliaCoreSDK.AudioOutputRoute.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioOutputRoute",
+                        "printedName": "GliaCoreSDK.AudioOutputRoute",
+                        "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11GliaCoreSDK16AudioOutputRouteO9bluetoothyA2CmF",
+            "mangledName": "$s11GliaCoreSDK16AudioOutputRouteO9bluetoothyA2CmF",
+            "moduleName": "GliaCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GliaWidgets"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "other",
+            "printedName": "other",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(GliaCoreSDK.AudioOutputRoute.Type) -> GliaCoreSDK.AudioOutputRoute",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioOutputRoute",
+                    "printedName": "GliaCoreSDK.AudioOutputRoute",
+                    "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "GliaCoreSDK.AudioOutputRoute.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioOutputRoute",
+                        "printedName": "GliaCoreSDK.AudioOutputRoute",
+                        "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11GliaCoreSDK16AudioOutputRouteO5otheryA2CmF",
+            "mangledName": "$s11GliaCoreSDK16AudioOutputRouteO5otheryA2CmF",
+            "moduleName": "GliaCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GliaWidgets"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11GliaCoreSDK16AudioOutputRouteO9hashValueSivp",
+            "mangledName": "$s11GliaCoreSDK16AudioOutputRouteO9hashValueSivp",
+            "moduleName": "GliaCoreSDK",
+            "implicit": true,
+            "spi_group_names": [
+              "GliaWidgets"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11GliaCoreSDK16AudioOutputRouteO9hashValueSivg",
+                "mangledName": "$s11GliaCoreSDK16AudioOutputRouteO9hashValueSivg",
+                "moduleName": "GliaCoreSDK",
+                "implicit": true,
+                "spi_group_names": [
+                  "GliaWidgets"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11GliaCoreSDK16AudioOutputRouteO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s11GliaCoreSDK16AudioOutputRouteO4hash4intoys6HasherVz_tF",
+            "moduleName": "GliaCoreSDK",
+            "implicit": true,
+            "spi_group_names": [
+              "GliaWidgets"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioOutputRoute",
+                "printedName": "GliaCoreSDK.AudioOutputRoute",
+                "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioOutputRoute",
+                "printedName": "GliaCoreSDK.AudioOutputRoute",
+                "usr": "s:11GliaCoreSDK16AudioOutputRouteO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11GliaCoreSDK16AudioOutputRouteO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s11GliaCoreSDK16AudioOutputRouteO2eeoiySbAC_ACtFZ",
+            "moduleName": "GliaCoreSDK",
+            "static": true,
+            "implicit": true,
+            "spi_group_names": [
+              "GliaWidgets"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:11GliaCoreSDK16AudioOutputRouteO",
+        "mangledName": "$s11GliaCoreSDK16AudioOutputRouteO",
+        "moduleName": "GliaCoreSDK",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "GliaWidgets"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
       },
       {
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "GliaCoreSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "WebRTC",
-        "printedName": "WebRTC",
         "declKind": "Import",
         "moduleName": "GliaCoreSDK"
       },
@@ -47797,48 +48222,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "ReactiveSwiftBindingTargetProvider",
-            "printedName": "ReactiveSwiftBindingTargetProvider",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "Value",
-                "printedName": "Value",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DependentMember",
-                    "printedName": "τ_0_0.Value"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:18GliaCoreDependency34ReactiveSwiftBindingTargetProviderP",
-            "mangledName": "$s18GliaCoreDependency34ReactiveSwiftBindingTargetProviderP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "ReactiveSwiftOptionalProtocol",
-            "printedName": "ReactiveSwiftOptionalProtocol",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "Wrapped",
-                "printedName": "Wrapped",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:18GliaCoreDependency29ReactiveSwiftOptionalProtocolP",
-            "mangledName": "$s18GliaCoreDependency29ReactiveSwiftOptionalProtocolP"
-          },
-          {
-            "kind": "Conformance",
             "name": "BitwiseCopyable",
             "printedName": "BitwiseCopyable",
             "usr": "s:s15BitwiseCopyableP",
@@ -49164,28 +49547,28 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Socket\/PubsubManager.swift",
       "kind": "Dictionary",
-      "offset": 20191,
+      "offset": 20121,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Socket\/PubsubManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 34008,
+      "offset": 33938,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Socket\/PubsubManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 34072,
+      "offset": 34002,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Socket\/PubsubManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 34228,
+      "offset": 34158,
       "length": 2,
       "value": "20"
     },
@@ -49197,20 +49580,6 @@
       "value": "5"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitIdentityResolver.swift",
-      "kind": "StringLiteral",
-      "offset": 1078,
-      "length": 17,
-      "value": "\"mock-account-id\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitIdentityResolver.swift",
-      "kind": "StringLiteral",
-      "offset": 1105,
-      "length": 14,
-      "value": "\"mock-user-id\""
-    },
-    {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/AudioMuteNotifying.swift",
       "kind": "IntegerLiteral",
       "offset": 4714,
@@ -49218,53 +49587,228 @@
       "value": "10"
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioSessionBuilder.swift",
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/AudioSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2060,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/AudioSession.swift",
       "kind": "IntegerLiteral",
-      "offset": 2321,
+      "offset": 2246,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/AudioSession.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3205,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/ConferenceHoldParser.swift",
+      "kind": "BooleanLiteral",
+      "offset": 575,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioEventLog.swift",
+      "kind": "StringLiteral",
+      "offset": 165,
+      "length": 10,
+      "value": "\"in-house\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioEventLog.swift",
+      "kind": "IntegerLiteral",
+      "offset": 778,
       "length": 1,
       "value": "1"
     },
     {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioEventLog.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7967,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioRejoinPacing.swift",
+      "kind": "IntegerLiteral",
+      "offset": 386,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioRejoinPacing.swift",
+      "kind": "IntegerLiteral",
+      "offset": 434,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitTwilioConfigurationBuilder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5266,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitTwilioConfigurationBuilder.swift",
+      "kind": "FloatLiteral",
+      "offset": 5333,
+      "length": 3,
+      "value": "0.8"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitTwilioConfigurationBuilder.swift",
+      "kind": "FloatLiteral",
+      "offset": 5339,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioSessionProvider.swift",
       "kind": "StringLiteral",
-      "offset": 1019,
+      "offset": 2241,
       "length": 5,
       "value": "\"gve\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioSessionProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 1188,
+      "offset": 2410,
       "length": 2,
-      "value": "10"
+      "value": "15"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioSessionProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 1239,
+      "offset": 2461,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioSessionProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 1290,
+      "offset": 2512,
       "length": 1,
       "value": "1"
     },
     {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioSessionProvider.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4004,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioSessionProvider.swift",
+      "kind": "Array",
+      "offset": 4049,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioSessionProvider.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4082,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioConferenceProvider.swift",
       "kind": "IntegerLiteral",
-      "offset": 3272,
+      "offset": 6184,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioConferenceProvider.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6241,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioConferenceProvider.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6283,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioConferenceProvider.swift",
       "kind": "Dictionary",
-      "offset": 3594,
+      "offset": 6842,
       "length": 3,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioConferenceProvider.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11745,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioConferenceProvider.swift",
+      "kind": "Dictionary",
+      "offset": 12834,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/MediaKitAudioQualityBridge.swift",
+      "kind": "StringLiteral",
+      "offset": 1062,
+      "length": 41,
+      "value": "\"com.glia.coresdk.mediakit-audio-quality\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/InHouseAudioSessionOwner.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3851,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/InHouseAudioSessionOwner.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6512,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/InHouseAudioSessionOwner.swift",
+      "kind": "StringLiteral",
+      "offset": 6743,
+      "length": 37,
+      "value": "\"com.glia.sdk.in-house-audio-session\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/InHouseAudioSessionOwner.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6851,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/InHouseAudioSessionOwner.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7108,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Audio\/InHouseAudioSessionOwner.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7144,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Model\/JSON\/QueueUpdate.swift",
@@ -49507,224 +50051,224 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 193,
+      "offset": 167,
       "length": 13,
       "value": "\"en_US_POSIX\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 322,
+      "offset": 296,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 573,
+      "offset": 547,
       "length": 5,
       "value": "4000"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 4552,
+      "offset": 4526,
       "length": 7,
       "value": "\"level\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 4591,
+      "offset": 4565,
       "length": 11,
       "value": "\"timestamp\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 4634,
+      "offset": 4608,
       "length": 12,
       "value": "\"user_agent\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 4672,
+      "offset": 4646,
       "length": 5,
       "value": "\"url\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 4707,
+      "offset": 4681,
       "length": 9,
       "value": "\"message\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 4744,
+      "offset": 4718,
       "length": 7,
       "value": "\"actor\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 4784,
+      "offset": 4758,
       "length": 12,
       "value": "\"attributes\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 4836,
+      "offset": 4810,
       "length": 22,
       "value": "\"geo.country_iso_code\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 4895,
+      "offset": 4869,
       "length": 18,
       "value": "\"geo.country_name\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 4944,
+      "offset": 4918,
       "length": 11,
       "value": "\"glia_team\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 5013,
+      "offset": 4987,
       "length": 6,
       "value": "\"file\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 5050,
+      "offset": 5024,
       "length": 10,
       "value": "\"function\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 5087,
+      "offset": 5061,
       "length": 6,
       "value": "\"line\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 5126,
+      "offset": 5100,
       "length": 13,
       "value": "\"device.name\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 5177,
+      "offset": 5151,
       "length": 19,
       "value": "\"device.os_version\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 6025,
+      "offset": 5999,
       "length": 13,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 6037,
+      "offset": 6011,
       "length": 53,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "Dictionary",
-      "offset": 6132,
+      "offset": 6106,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 6464,
+      "offset": 6438,
       "length": 36,
       "value": "\"iOS SDK \""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 6499,
+      "offset": 6473,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 6597,
+      "offset": 6571,
       "length": 61,
       "value": "\"package:\/\/\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 6647,
+      "offset": 6621,
       "length": 9,
       "value": "\"unknown\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 6657,
+      "offset": 6631,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 6890,
+      "offset": 6864,
       "length": 9,
       "value": "\"ios_sdk\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 7527,
+      "offset": 7501,
       "length": 8,
       "value": "\"mobile\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 7773,
+      "offset": 7747,
       "length": 9,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Remote\/RemoteLogger.swift",
       "kind": "StringLiteral",
-      "offset": 7781,
+      "offset": 7755,
       "length": 3,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/StreamBuilder.swift",
       "kind": "IntegerLiteral",
-      "offset": 1606,
+      "offset": 679,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/StreamBuilder.swift",
       "kind": "IntegerLiteral",
-      "offset": 1632,
+      "offset": 705,
       "length": 1,
       "value": "0"
     },
@@ -49794,28 +50338,28 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Interface.swift",
       "kind": "IntegerLiteral",
-      "offset": 4379,
+      "offset": 4275,
       "length": 6,
       "value": "10000"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Interface.swift",
       "kind": "IntegerLiteral",
-      "offset": 8076,
+      "offset": 7972,
       "length": 3,
       "value": "999"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Interface.swift",
       "kind": "IntegerLiteral",
-      "offset": 8102,
+      "offset": 7998,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Interface.swift",
       "kind": "IntegerLiteral",
-      "offset": 8132,
+      "offset": 8028,
       "length": 4,
       "value": "1001"
     },
@@ -49850,21 +50394,21 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/MediaQuality\/StatsProcessor\/Mappers\/CalculatedData.swift",
       "kind": "FloatLiteral",
-      "offset": 174,
+      "offset": 155,
       "length": 5,
       "value": "300.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/MediaQuality\/StatsProcessor\/Mappers\/CalculatedData.swift",
       "kind": "FloatLiteral",
-      "offset": 233,
+      "offset": 214,
       "length": 4,
       "value": "50.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/MediaQuality\/StatsProcessor\/Mappers\/CalculatedData.swift",
       "kind": "FloatLiteral",
-      "offset": 297,
+      "offset": 278,
       "length": 3,
       "value": "5.0"
     },
@@ -49949,8 +50493,29 @@
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/LogScrubber.swift",
       "kind": "Array",
       "offset": 108,
-      "length": 291,
-      "value": "[(\"(?i)(authorization|x-auth-token|x-api-key|x-access-token):\\s*\\S+\", \"[HEADER]\"), (\"(?i)Bearer\\s+[A-Za-z0-9\\-._~+\/]+=*\", \"[BEARER]\"), (\"eyJ[A-Za-z0-9\\-_]+\\.eyJ[A-Za-z0-9\\-_]+\\.[A-Za-z0-9\\-_]+\", \"[JWT]\"), (\"gl[su]_[A-Za-z0-9]+\", \"[API SECRET]\")]"
+      "length": 534,
+      "value": "[(\"(?i)\\b(?:(?:proxy-)?authorization|x-auth-token|x-api-key|x-access-token)[\"']?\\s*[:=]\\s*[\"']?(?:(?:bearer|basic)\\s+)?[^\\s\"']+\", \"[HEADER]\"), (\"(?i)Bearer\\s+[A-Za-z0-9\\-._~+\/]+=*\", \"[BEARER]\"), (\"eyJ[A-Za-z0-9\\-_]+\\.eyJ[A-Za-z0-9\\-_]+\\.[A-Za-z0-9\\-_]+\", \"[JWT]\"), (\"gl[su]_[A-Za-z0-9]+\", \"[API SECRET]\")]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/MediaKitLoggerAdapter.swift",
+      "kind": "StringLiteral",
+      "offset": 1503,
+      "length": 24,
+      "value": "\"^\\[([^\\]]+)\\] ?(.*)$\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/MediaKitLoggerAdapter.swift",
+      "kind": "StringLiteral",
+      "offset": 1577,
+      "length": 42,
+      "value": "\"^(TwilioVoiceCall)\\[([^\\]]*)\\]: ?(.*)$\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/AudioLogSanitizer.swift",
+      "kind": "Array",
+      "offset": 521,
+      "length": 625,
+      "value": "[(\"(?s)v=0(?:\\r?\\n|\\\\r\\\\n).*\", \"[SDP]\"), (\"(?i)\"sdp\"\\s*:\\s*\"(?:[^\"\\\\]|\\\\.)*\"\", \"\"sdp\":\"[SDP]\"\"), (\"(?im)\\ba=(?:ice-ufrag|ice-pwd|fingerprint|crypto|candidate):\\S*\", \"[SDP]\"), (\"(?i)\\b[a-z][a-z0-9+.\\-]*:\/\/[^\\s\"'<>]+\", \"[URL]\"), (\"(?i)\\b(access_?token|refresh_?token|auth_?ticket|ticket|token|password|secret)([\"']?\\s*[:=]\\s*[\"']?)[^\\s\"'&,;}]+\", \"$1$2[REDACTED]\")]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/UserDefaultsClient\/UserDefaultsClient.Mock.swift",
@@ -50598,162 +51163,225 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 674,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 878,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
       "kind": "StringLiteral",
-      "offset": 314,
+      "offset": 968,
       "length": 9,
       "value": "\"two_way\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
       "kind": "StringLiteral",
-      "offset": 356,
+      "offset": 1010,
       "length": 9,
       "value": "\"one_way\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
       "kind": "StringLiteral",
-      "offset": 411,
+      "offset": 1065,
       "length": 33,
       "value": "\"comms:media_upgrade_request:ack\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1155,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1319,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 20342,
+      "offset": 2866,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 26648,
+      "offset": 30919,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 35605,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 35642,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 27616,
+      "offset": 35694,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 35825,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 35858,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 41172,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Engagement\/MediaManager\/MediaManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 42754,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 708,
+      "offset": 577,
       "length": 13,
       "value": "\"medra-ready\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 758,
+      "offset": 627,
       "length": 29,
       "value": "\"medra-request-communication\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 823,
+      "offset": 692,
       "length": 28,
       "value": "\"medra-accept-communication\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 895,
+      "offset": 764,
       "length": 37,
       "value": "\"medra-confirm-communication-request\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 963,
+      "offset": 832,
       "length": 17,
       "value": "\"connection-lock\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1018,
+      "offset": 887,
       "length": 25,
       "value": "\"connection-lock-confirm\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1079,
+      "offset": 948,
       "length": 23,
       "value": "\"offer-add-description\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1139,
+      "offset": 1008,
       "length": 24,
       "value": "\"answer-add-description\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1195,
+      "offset": 1064,
       "length": 19,
       "value": "\"add-ice-candidate\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1248,
+      "offset": 1117,
       "length": 26,
       "value": "\"medra-stop-communication\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1318,
+      "offset": 1187,
       "length": 36,
       "value": "\"medra-cancel-communication-request\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1391,
+      "offset": 1260,
       "length": 29,
       "value": "\"medra-decline-communication\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1448,
+      "offset": 1317,
       "length": 20,
       "value": "\"medra-stop-streams\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1502,
+      "offset": 1371,
       "length": 26,
       "value": "\"medra-hold-communication\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1564,
+      "offset": 1433,
       "length": 28,
       "value": "\"medra-resume-communication\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
       "kind": "StringLiteral",
-      "offset": 1626,
-      "length": 20,
-      "value": "\"medra-twilio-ready\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Medra.swift",
-      "kind": "StringLiteral",
-      "offset": 1975,
+      "offset": 1790,
       "length": 22,
       "value": "\"visitor-screen-video\""
     },
@@ -50781,63 +51409,63 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Log.swift",
       "kind": "StringLiteral",
-      "offset": 474,
+      "offset": 448,
       "length": 5,
       "value": "\"❌\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Log.swift",
       "kind": "StringLiteral",
-      "offset": 503,
+      "offset": 477,
       "length": 8,
       "value": "\"⚠️\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Log.swift",
       "kind": "StringLiteral",
-      "offset": 532,
+      "offset": 506,
       "length": 8,
       "value": "\"ℹ️\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Log.swift",
       "kind": "StringLiteral",
-      "offset": 562,
+      "offset": 536,
       "length": 6,
       "value": "\"🔎\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Log.swift",
       "kind": "BooleanLiteral",
-      "offset": 1122,
+      "offset": 1096,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Log.swift",
       "kind": "BooleanLiteral",
-      "offset": 2191,
+      "offset": 2165,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Log.swift",
       "kind": "Array",
-      "offset": 2482,
+      "offset": 2456,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Log.swift",
       "kind": "Array",
-      "offset": 2593,
+      "offset": 2567,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Logger\/Log.swift",
       "kind": "Dictionary",
-      "offset": 2790,
+      "offset": 2764,
       "length": 3,
       "value": "[]"
     },
@@ -51343,61 +51971,47 @@
       "kind": "StringLiteral",
       "offset": 4411,
       "length": 14,
-      "value": "\"SALEMOVEMSa1\""
+      "value": "\"SALEMOVEMSv1\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/RTCClient.swift",
       "kind": "StringLiteral",
       "offset": 4468,
       "length": 14,
-      "value": "\"SALEMOVEMSa0\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/RTCClient.swift",
-      "kind": "StringLiteral",
-      "offset": 4526,
-      "length": 14,
-      "value": "\"SALEMOVEMSv1\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/RTCClient.swift",
-      "kind": "StringLiteral",
-      "offset": 4583,
-      "length": 14,
       "value": "\"SALEMOVEMSv0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/RTCClient.swift",
       "kind": "StringLiteral",
-      "offset": 4642,
+      "offset": 4527,
       "length": 14,
       "value": "\"SALEMOVEMSs1\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/RTCClient.swift",
       "kind": "StringLiteral",
-      "offset": 4700,
+      "offset": 4585,
       "length": 14,
       "value": "\"SALEMOVEMSs0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/RTCClient.swift",
       "kind": "StringLiteral",
-      "offset": 4756,
+      "offset": 4641,
       "length": 10,
       "value": "\"GLIAMSo0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/RTCClient.swift",
       "kind": "StringLiteral",
-      "offset": 4840,
+      "offset": 4725,
       "length": 7,
       "value": "\"offer\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/RTCClient.swift",
       "kind": "StringLiteral",
-      "offset": 4880,
+      "offset": 4765,
       "length": 8,
       "value": "\"answer\""
     },
@@ -51951,13 +52565,6 @@
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Connection.swift",
       "kind": "FloatLiteral",
       "offset": 127,
-      "length": 4,
-      "value": "10.0"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Connection.swift",
-      "kind": "FloatLiteral",
-      "offset": 171,
       "length": 4,
       "value": "11.0"
     },
@@ -52538,7 +53145,14 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/MedraError.swift",
       "kind": "BooleanLiteral",
-      "offset": 2932,
+      "offset": 3191,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/MedraError.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3218,
       "length": 5,
       "value": "false"
     },
@@ -52547,7 +53161,7 @@
       "kind": "StringLiteral",
       "offset": 426,
       "length": 7,
-      "value": "\"4.1.0\""
+      "value": "\"4.1.1\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/NetworkConnectionMonitor\/PathMonitorClient.Live.swift",
@@ -52580,203 +53194,203 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 2385,
+      "offset": 2350,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 2841,
+      "offset": 2806,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 4154,
+      "offset": 4119,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 4561,
+      "offset": 4526,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 4788,
+      "offset": 4753,
       "length": 93,
       "value": "\"Remote string could not be fetched because self was unexpectedly deallocated, key='\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 4878,
+      "offset": 4843,
       "length": 4,
       "value": "\"'.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 5067,
+      "offset": 5032,
       "length": 46,
       "value": "\"Custom locale not initialized, key='\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 5110,
+      "offset": 5075,
       "length": 4,
       "value": "\"'.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 5171,
+      "offset": 5136,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 5322,
+      "offset": 5287,
       "length": 53,
       "value": "\"Key does not exist in remote strings, key='\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 5372,
+      "offset": 5337,
       "length": 4,
       "value": "\"'.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 7884,
+      "offset": 7946,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 8301,
+      "offset": 8363,
       "length": 93,
       "value": "\"Setting 'activeEngagement' from '\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 8353,
+      "offset": 8415,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 8356,
+      "offset": 8418,
       "length": 6,
       "value": "\"' to '\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 8388,
+      "offset": 8450,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 8391,
+      "offset": 8453,
       "length": 3,
       "value": "\"'.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 8443,
+      "offset": 8505,
       "length": 76,
       "value": "\"Active engagement room ID: \""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 8511,
+      "offset": 8573,
       "length": 6,
       "value": "\"none\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 8518,
+      "offset": 8580,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 9291,
+      "offset": 9358,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "IntegerLiteral",
-      "offset": 10045,
+      "offset": 10112,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "Dictionary",
-      "offset": 12511,
+      "offset": 13005,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 44463,
+      "offset": 44737,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 44829,
+      "offset": 45103,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 73519,
+      "offset": 73648,
       "length": 64,
       "value": "\"Channel connection has not been established. Error='\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 73580,
+      "offset": 73709,
       "length": 4,
       "value": "\"'.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 108819,
+      "offset": 109452,
       "length": 22,
       "value": "\"capabilities:request\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/API\/GliaCore\/GliaCore.swift",
       "kind": "StringLiteral",
-      "offset": 108878,
+      "offset": 109511,
       "length": 23,
       "value": "\"capabilities:response\""
     },
@@ -52872,62 +53486,6 @@
       "value": "\".locale\""
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Conferences\/TwilioClient\/TwilioClient.Mock.swift",
-      "kind": "Dictionary",
-      "offset": 713,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Conferences\/ConferenceProvider.swift",
-      "kind": "Dictionary",
-      "offset": 1150,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Conferences\/ConferenceProvider.swift",
-      "kind": "BooleanLiteral",
-      "offset": 3340,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Conferences\/ConferenceProvider.swift",
-      "kind": "BooleanLiteral",
-      "offset": 17177,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Conferences\/ConferenceProvider.swift",
-      "kind": "BooleanLiteral",
-      "offset": 18437,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Conferences\/ConferenceProvider.swift",
-      "kind": "IntegerLiteral",
-      "offset": 24530,
-      "length": 1,
-      "value": "5"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Conferences\/ConferenceProvider.swift",
-      "kind": "FloatLiteral",
-      "offset": 24590,
-      "length": 3,
-      "value": "0.8"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Conferences\/ConferenceProvider.swift",
-      "kind": "FloatLiteral",
-      "offset": 24596,
-      "length": 3,
-      "value": "1.0"
-    },
-    {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Stream.swift",
       "kind": "StringLiteral",
       "offset": 151,
@@ -52942,317 +53500,303 @@
       "value": "\"video-resumed\""
     },
     {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Stream.swift",
-      "kind": "StringLiteral",
-      "offset": 248,
-      "length": 13,
-      "value": "\"audio-muted\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Medra\/Stream.swift",
-      "kind": "StringLiteral",
-      "offset": 296,
-      "length": 15,
-      "value": "\"audio-unmuted\""
-    },
-    {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "Array",
-      "offset": 639,
+      "offset": 588,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "Dictionary",
-      "offset": 1166,
+      "offset": 1115,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 2319,
+      "offset": 2268,
       "length": 4,
       "value": "\"ok\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 2511,
+      "offset": 2460,
       "length": 9,
       "value": "\"timeout\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 2523,
+      "offset": 2472,
       "length": 7,
       "value": "\"error\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 2973,
+      "offset": 2922,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "IntegerLiteral",
-      "offset": 3364,
+      "offset": 3313,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 3581,
+      "offset": 3530,
       "length": 10,
       "value": "\"phx_join\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 4165,
+      "offset": 4114,
       "length": 87,
       "value": "\"OnEvent Callback!\ntopic=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 4214,
+      "offset": 4163,
       "length": 5,
       "value": "\" event=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 4229,
+      "offset": 4178,
       "length": 10,
       "value": "\" rawMessage=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 4251,
+      "offset": 4200,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "Array",
-      "offset": 4526,
+      "offset": 4475,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 4771,
+      "offset": 4720,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 5347,
+      "offset": 5296,
       "length": 179,
       "value": "\"Push event=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 5386,
+      "offset": 5335,
       "length": 5,
       "value": "\"\ntopic=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 5432,
+      "offset": 5381,
       "length": 7,
       "value": "\"\ntimeout=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 5467,
+      "offset": 5416,
       "length": 7,
       "value": "\" onError=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 5506,
+      "offset": 5455,
       "length": 600,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "Array",
-      "offset": 5666,
+      "offset": 5615,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "IntegerLiteral",
-      "offset": 5974,
+      "offset": 5923,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 6120,
+      "offset": 6069,
       "length": 150,
       "value": "\"Push Success!\ntopic=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 6223,
+      "offset": 6172,
       "length": 5,
       "value": "\" event=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 6238,
+      "offset": 6187,
       "length": 202,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 6466,
+      "offset": 6415,
       "length": 199,
       "value": "\"Push Error!\ntopic=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 6567,
+      "offset": 6516,
       "length": 5,
       "value": "\" event:\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 6582,
+      "offset": 6531,
       "length": 1,
       "value": "\")\nerror=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 6630,
+      "offset": 6579,
       "length": 1,
       "value": "\"!!!\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 6930,
+      "offset": 6879,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 7447,
+      "offset": 7396,
       "length": 29,
       "value": "\"Push: Can't encode payload!\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "IntegerLiteral",
-      "offset": 7642,
+      "offset": 7591,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 7845,
+      "offset": 7794,
       "length": 49,
       "value": "\"OnOpen Callback!\ntopic=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 7893,
+      "offset": 7842,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 8204,
+      "offset": 8153,
       "length": 94,
       "value": "\"OnClose Callback!\ntopic=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 8253,
+      "offset": 8202,
       "length": 7,
       "value": "\" payload=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 8297,
+      "offset": 8246,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 8401,
+      "offset": 8350,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 8513,
+      "offset": 8462,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 8929,
+      "offset": 8878,
       "length": 66,
       "value": "\"OnError Callback!\ntopic=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 8978,
+      "offset": 8927,
       "length": 5,
       "value": "\" error=\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 8993,
+      "offset": 8942,
       "length": 1,
       "value": "\")\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 9212,
+      "offset": 9161,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Utilities\/PhoenixClient\/PhoenixClient.Adapters.swift",
       "kind": "StringLiteral",
-      "offset": 9480,
+      "offset": 9429,
       "length": 14,
       "value": "\"ErrorPayload\""
     },
@@ -53546,7 +54090,7 @@
     {
       "filePath": "\/Users\/runner\/work\/ios-sdk\/ios-sdk\/GliaCoreSDK\/GliaCoreSDK\/Classes\/Interaction\/Reader\/Interaction.Reader.swift",
       "kind": "BooleanLiteral",
-      "offset": 10627,
+      "offset": 10583,
       "length": 4,
       "value": "true"
     },
