@@ -1,0 +1,135 @@
+# Finishes a GliaCoreSDK release.
+#
+# The Release workflow in salemove/ios-sdk uploads the xcframework to a draft
+# release here and opens a `release/<version>` pull request that points
+# Package.swift at it. Merging that pull request runs this workflow, which:
+#   1. checks the draft's xcframework against the checksum in Package.swift
+#   2. publishes the release, tagging the merge commit
+#   3. starts the GliaWidgets workflow that opens the dependency update pull request
+#
+# The two jobs are separate so that "Re-run failed jobs" can repeat the
+# GliaWidgets hand-off without touching the published release.
+name: Release
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+env:
+  ASSET_NAME: GliaCoreSDK.xcframework.zip
+  WIDGETS_REPO: salemove/ios-sdk-widgets
+
+jobs:
+  publish:
+    name: Publish release
+    if: >-
+      github.event.pull_request.merged == true &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'release/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # publish the release and create its tag
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      checksum: ${{ steps.manifest.outputs.checksum }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HEAD_REF: ${{ github.event.pull_request.head.ref }}
+      MERGE_SHA: ${{ github.event.pull_request.merge_commit_sha }}
+    steps:
+      - name: Read version from the branch name
+        id: version
+        run: |
+          set -euo pipefail
+          version="${HEAD_REF#release/}"
+          if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::'$version' is not a semantic version."
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout the merge commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.merge_commit_sha }}
+          persist-credentials: false
+
+      - name: Read checksum from Package.swift
+        id: manifest
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          if ! grep -q "/releases/download/${VERSION}/${ASSET_NAME}" Package.swift; then
+            echo "::error::Package.swift does not point at the ${VERSION} release."
+            exit 1
+          fi
+          checksum="$(perl -0777 -ne 'print $1 if /GliaCoreSDK\.xcframework\.zip",\s*checksum:\s*"([0-9a-f]{64})"/' Package.swift)"
+          if [ -z "$checksum" ]; then
+            echo "::error::No GliaCoreSDK checksum found in Package.swift."
+            exit 1
+          fi
+          echo "checksum=$checksum" >> "$GITHUB_OUTPUT"
+
+      - name: Check the uploaded XCFramework matches Package.swift
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          CHECKSUM: ${{ steps.manifest.outputs.checksum }}
+        run: |
+          set -euo pipefail
+          gh release download "$VERSION" --repo "$GITHUB_REPOSITORY" --pattern "$ASSET_NAME" --dir "$RUNNER_TEMP/asset"
+          actual="$(sha256sum "$RUNNER_TEMP/asset/$ASSET_NAME" | awk '{print $1}')"
+          if [ "$actual" != "$CHECKSUM" ]; then
+            echo "::error::The release asset's SHA-256 is $actual, Package.swift expects $CHECKSUM."
+            exit 1
+          fi
+
+      - name: Publish the release
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          if [ "$(gh release view "$VERSION" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" != "true" ]; then
+            echo "Release $VERSION is already published."
+            exit 0
+          fi
+          gh release edit "$VERSION" --repo "$GITHUB_REPOSITORY" --draft=false --target "$MERGE_SHA"
+
+  widgets-pull-request:
+    name: Open pull request in GliaWidgets
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate PR bot token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ secrets.MOBILE_PR_BOT_APP_ID }}
+          private-key: ${{ secrets.MOBILE_PR_BOT_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ios-sdk-widgets
+
+      # GliaWidgets owns the update itself: its "Update dependencies" workflow
+      # rewrites the manifests and opens the pull request.
+      - name: Start the GliaWidgets dependency update
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          VERSION: ${{ needs.publish.outputs.version }}
+          CHECKSUM: ${{ needs.publish.outputs.checksum }}
+        run: |
+          set -euo pipefail
+          gh workflow run update-dependencies.yml \
+            --repo "$WIDGETS_REPO" \
+            --ref development \
+            -f version="$VERSION" \
+            -f checksum="$CHECKSUM"
