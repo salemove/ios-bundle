@@ -16,8 +16,8 @@ Glia Technologies
 ### Requirements
 
 - iOS 15.1+
-- Xcode 15.1+
-- Swift 5.3
+- Xcode 26+
+- Swift 6.2+
 
 ### Getting Started
 
