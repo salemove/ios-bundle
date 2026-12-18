@@ -5,7 +5,7 @@
 # Package.swift at it. Merging that pull request runs this workflow, which:
 #   1. checks the draft's xcframework against the checksum in Package.swift
 #   2. publishes the release, tagging the merge commit
-#   3. starts the GliaWidgets workflow that opens the dependency update pull request
+#   3. opens the dependency update pull request in GliaWidgets
 #
 # The two jobs are separate so that "Re-run failed jobs" can repeat the
 # GliaWidgets hand-off without touching the published release.
@@ -107,9 +107,13 @@ jobs:
   widgets-pull-request:
     name: Open pull request in GliaWidgets
     needs: publish
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # GliaWidgets' update script uses BSD sed.
+    runs-on: macos-15
+    timeout-minutes: 20
     steps:
+      # Contents and pull requests are all the PR bot may write. Starting
+      # GliaWidgets' own "Update dependencies" workflow from here would need the
+      # Actions permission as well, so this job does that workflow's work itself.
       - name: Generate PR bot token
         id: app-token
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
@@ -118,18 +122,41 @@ jobs:
           private-key: ${{ secrets.MOBILE_PR_BOT_PRIVATE_KEY }}
           owner: ${{ github.repository_owner }}
           repositories: ios-sdk-widgets
+          permission-contents: write
+          permission-pull-requests: write
 
-      # GliaWidgets owns the update itself: its "Update dependencies" workflow
-      # rewrites the manifests and opens the pull request.
-      - name: Start the GliaWidgets dependency update
+      # The PR bot token pushes the branch, so the update PR runs its checks.
+      - name: Checkout GliaWidgets
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ env.WIDGETS_REPO }}
+          ref: development
+          fetch-depth: 0
+          token: ${{ steps.app-token.outputs.token }}
+
+      - name: Configure git author
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
-          VERSION: ${{ needs.publish.outputs.version }}
-          CHECKSUM: ${{ needs.publish.outputs.checksum }}
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
         run: |
           set -euo pipefail
-          gh workflow run update-dependencies.yml \
-            --repo "$WIDGETS_REPO" \
-            --ref development \
-            -f version="$VERSION" \
-            -f checksum="$CHECKSUM"
+          user_id=$(gh api "/users/${APP_SLUG}%5Bbot%5D" --jq .id)
+          git config user.name "${APP_SLUG}[bot]"
+          git config user.email "${user_id}+${APP_SLUG}[bot]@users.noreply.github.com"
+
+      # Gems install outside the checkout: the lane commits with `git add -A`.
+      - name: Install gems
+        timeout-minutes: 10
+        env:
+          BUNDLE_PATH: ${{ runner.temp }}/bundle
+        run: bundle install --jobs 4
+
+      # The same lane GliaWidgets' "Update dependencies" workflow runs.
+      - name: Open the dependency update pull request
+        timeout-minutes: 10
+        env:
+          BUNDLE_PATH: ${{ runner.temp }}/bundle
+          GITHUB_PULL_REQUEST_API_BEARER: ${{ steps.app-token.outputs.token }}
+          VERSION: ${{ needs.publish.outputs.version }}
+          CHECKSUM: ${{ needs.publish.outputs.checksum }}
+        run: bundle exec fastlane ios create_pr_for_dependencies_update version:"$VERSION" checksum:"$CHECKSUM"
